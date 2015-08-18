@@ -12,7 +12,7 @@ The game is played on four grids, two for each player. The grids are 10x10 squar
 ## Rules
 1. Players are to place ships secretly.
 2. Ships are not allowed to overlap.
-3. The types and numbers of ships allowed are the same for each player.  
+3. The types and numbers of ships allowed are the same for each player.
 # 3. Game screens and flow.
 Show the basic screens of the game and how a player can get between each. For
 example, show the intro/splash screen, main menu, options, in-game, high-score,
