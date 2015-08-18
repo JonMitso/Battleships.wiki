@@ -42,6 +42,9 @@ Each player has two 10x10 grids, one of grids is for the arrangement of the play
 *Background for grids
 
 *Ship images
+
 *Dramatic in-game music
+
 *Main-menu music
+
 *Announcer voice (maybe)
