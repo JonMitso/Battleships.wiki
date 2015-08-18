@@ -1,4 +1,4 @@
-# 1. Team and Title Details.
+1. Team and Title Details.
 ## Team Members
 Jonathon Mitsopoulos - 7666705  
 Jarrod Wade - 100375562  
@@ -29,6 +29,7 @@ The game is of the pencil and paper style, following the users playing on two 10
 ## High Score screen
 
 # 4. User Interface. Jonathon
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Battleships_Paper_Game.svg/2000px-Battleships_Paper_Game.svg.png)# 
 ## Initial screen
 Appears at the beginning of the game as a grid with A-J as rows and 1-10 as columns symmetrical across both player fields. The game waits for players to place ships on the field. This is first done on the left hand side of the field (player 1) of the above screenshot. This player will also see attacks towards him on this side of the screen when there is cross fire with the opposing player (player 2). Attacks will move across to the other side of the screen appearing on player 2’s portion. Successful hits appear as red, while a miss appears in white on either player screens.  
 ## Placing ships 
