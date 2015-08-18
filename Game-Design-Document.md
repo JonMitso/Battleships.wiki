@@ -15,6 +15,9 @@ closing credits, etc.
 # 4. User Interface Jonathon
 ## Initial screen
 Appears at the beginning of the game as a grid with A-J as rows and 1-10 as columns symmetrical across both player fields. The game waits for players to place ships on the field. This is first done on the left hand side of the field (player 1) of the above screenshot. This player will also see attacks towards him on this side of the screen when there is cross fire with the opposing player (player 2). Attacks will move across to the other side of the screen appearing on player 2’s portion. Successful hits appear as red, while a miss appears in white on either player screens.  
+## Placing ships 
+Right clicking in a region on your portion of the screen bring up a menu to select to place a ship. A submenu appears, displaying the types of ships you can select from as well as their size. Selecting a ship will place its sprite on the screen in the designated area, that is where the cursor was. Rotating the ship is done via the middle click of the mouse. Placing the ship involves holding the left click on the mouse while moving it to the desired location. 
+
 # 5. Gameplay Alex
 Each player has two 10x10 grids, one of grids is for the arrangement of the players own battleships and to record their opponents hits whilst the other grid is for recording the players own shot/hits. At the start of the game both players begin secretly arranging their ships on their own grids. Players must arrange all five ships either vertically or horizontally on the grid. 
 # 6. Assets Alex
