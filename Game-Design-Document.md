@@ -12,7 +12,7 @@ closing credits, etc.
 For any of the screens you have noted, describe the details. Be particular for the ingame
 interaction the player does.  
 # 5. Gameplay Alex
-Each player has two 10x10 grids, one of grids is for the arrangement of the players own battleships and to record their opponents hits whilst the other grid is for recording the players own shot/hits.
+Each player has two 10x10 grids, one of grids is for the arrangement of the players own battleships and to record their opponents hits whilst the other grid is for recording the players own shot/hits. At the start of the game both players begin secretly arranging their ships on their own grids. Players must arrange all five ships either vertically or horizontally on the grid. 
 # 6. Assets Alex
 List (no need for graphics in this basic document) what assets, in this case images
 and audio files are needed.  
