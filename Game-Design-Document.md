@@ -7,8 +7,8 @@ Alex Panetta - 100583190
 **Battleship**
 # 2. Overview of the gameplay. Jarrod
 Overview
-Battleship is a simple guessing game for two players.  
-The game is played on four grids, two for each player. The grids are 10x10 squares, each individual square is referenced by a letter and number. One grid is used to place your own ships and record shots taken by the opponent. The other grid is used to take and record your own shots.
+Battleship is a simple turn-based guessing game for two players.  
+The game is of the pencil and paper style, following the users playing on two 10x10 grids.
 # 3. Game screens and flow.
 Show the basic screens of the game and how a player can get between each. For
 example, show the intro/splash screen, main menu, options, in-game, high-score,
