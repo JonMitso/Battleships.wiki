@@ -1,5 +1,6 @@
 # 1. Team and Title Details
 Jonathon Mitsopoulos - 7666705
+Jarrod Wade - 100375562
 # 2. Overview of the gameplay.
 A very short description of the story, target platform, visual style and audio style.
 # 3. Game screens and flow.
