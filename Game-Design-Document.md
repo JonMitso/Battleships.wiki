@@ -1,4 +1,4 @@
-1. Team and Title Details.
+# 1. Team and Title Details.
 ## Team Members
 Jonathon Mitsopoulos - 7666705  
 Jarrod Wade - 100375562  
@@ -11,23 +11,23 @@ Battleship is a simple turn-based guessing game for two players.
 Battleship has no story.  
   
 **Target Platform**  
-Battleship is PC title.  
+Battleship is an online PC title.  
   
 **Visual Style**  
 The game is of the pencil and paper style, following the users playing on two 10x10 grids.
 # 3. Game screens and flow. Jarrod
 ## Intro/Splash screen
-
+The intro screen. Simply displaying the Battleship title. Players enter the Main Menu through the 'Space Key' which is prompted.  
 ## Main Menu screen
-
+The Main Menu screen displays a simple list to access the game itself, game options, high scores, credits, and exit. Access to different screens is achieved by using the mouse to click the list tabs.   
 ## Options screen
-
+The Options screen gives access to the games functions; graphics, sound, and keyboard/mouse controls. Exits out to the main menu screen, or pause screen, depending on game state.  
 ## Game screen
-
+The game itself follows the standard gameplay of placing ships and firing on ships on the grid.  
 ### Pause screen
-
+The game can be paused with the 'p' key, due to pause starting with a 'p'. The pause screen can be used to access the game options, return to the main menu, and exit function.  
 ## High Score screen
-
+The High Score screen displays a list of users and scores (a tally of wins). The screen is showed after the completion of a game, or can be accessed through the main menu.
 # 4. User Interface. Jonathon
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Battleships_Paper_Game.svg/2000px-Battleships_Paper_Game.svg.png)
 ## Initial screen
