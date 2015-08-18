@@ -6,13 +6,9 @@ Alex Panetta - 100583190
 ## Game Title
 **Battleship**
 # 2. Overview of the gameplay. Jarrod
-## Overview
+Overview
 Battleship is a simple guessing game for two players.  
 The game is played on four grids, two for each player. The grids are 10x10 squares, each individual square is referenced by a letter and number. One grid is used to place your own ships and record shots taken by the opponent. The other grid is used to take and record your own shots.
-## Rules
-1. Players are to place ships secretly.
-2. Ships are not allowed to overlap.
-3. The types and numbers of ships allowed are the same for each player.
 # 3. Game screens and flow.
 Show the basic screens of the game and how a player can get between each. For
 example, show the intro/splash screen, main menu, options, in-game, high-score,
