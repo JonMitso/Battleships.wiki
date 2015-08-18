@@ -6,8 +6,12 @@ Alex Panetta - 100583190
 ## Game Title
 **Battleship**
 # 2. Overview of the gameplay. Jarrod
+**Overview**
 Battleship is a simple turn-based guessing game for two players.  
-The game is of the pencil and paper style, following the users playing on two 10x10 grids.
+**Target Platform**  
+Battleship is PC exclusive AAA title. DLC as standard.  
+**Visual Style**  
+The game is of the pencil and paper style, following the users playing on two 10x10 grids.    
 # 3. Game screens and flow.
 Show the basic screens of the game and how a player can get between each. For
 example, show the intro/splash screen, main menu, options, in-game, high-score,
