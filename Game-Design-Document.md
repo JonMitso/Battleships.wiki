@@ -10,11 +10,10 @@ Alex Panetta - 100583190
 Battleship is a simple turn-based guessing game for two players.  
   
 **Target Platform**  
-Battleship is PC exclusive AAA title. DLC as standard.  
+Battleship is PC title.  
   
 **Visual Style**  
-The game is of the pencil and paper style, following the users playing on two 10x10 grids.  
-  
+The game is of the pencil and paper style, following the users playing on two 10x10 grids.
 # 3. Game screens and flow.
 Show the basic screens of the game and how a player can get between each. For
 example, show the intro/splash screen, main menu, options, in-game, high-score,
