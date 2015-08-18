@@ -13,7 +13,7 @@ ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
 # 4. User Interface Jonathon
 For any of the screens you have noted, describe the details. Be particular for the ingame
 interaction the player does.
-# 5. Gameplay
+# 5. Gameplay Alex
 Describe the mechanic or rules of the game. For example, what is the result of a
 player move, what is a legal move, and so on.
 # 6. Assets:Jonathon
