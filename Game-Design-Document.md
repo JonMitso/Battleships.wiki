@@ -8,6 +8,7 @@ Alex Panetta - 100583190
 # 2. Overview of the gameplay. Jarrod
 **Overview**  
 Battleship is a simple turn-based guessing game for two players.  
+Battleship has no story.  
   
 **Target Platform**  
 Battleship is PC title.  
