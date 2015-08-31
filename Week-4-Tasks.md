@@ -1,1 +1,17 @@
 # Create list of all files and what each file is for
+## File List: 
+	- README.md
+		○ Gives a description of what these files are for, the computer requirements to run the software and clear instruction as to how to run the software. 
+	- Out.log 
+		○ A log file containing what was ignored, assembled, version, compiled program output location, errors, warnings, if the compilation was successful and the time taken to compile 
+	- Build.sh
+		○ Used to build the program from command line 
+	- Run.sh
+		○ Used to run the program from command line 
+	- .gitignore
+		○ specifies intentionally untracked files that Git should ignore. 
+	- Src folder 
+		○ Contains all the relevant source file made up of function and methods used within the Battleship VB.net project which are called and executed as required. 
+	- Resources folder
+		○ Contains all animations, fonts, images, panels, sounds a .txt to save high scores to. 
+		○ These are all required to make allow Battleship game function correctly.  
