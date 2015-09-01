@@ -35,3 +35,12 @@
 -	When clicking to place a ship on the board, the position of the click does not match where the ship will    actually be placed. Instead it is placed at a random spot on the grid. 
 -	The comment telling the player of a ship exiting in a particular position on the board output incorrectly 
 -	No quit button on game GUI
+## List of redundant files
+-	deploy_button_hl
+-	FileDialog_Active
+-	FileDialog_Background
+-	FileDialog_Inactive
+-	FileDialog_Scroll
+-	FileDialog_ScrollSmall
+-	loader_empty
+-	loader_full
