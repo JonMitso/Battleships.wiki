@@ -27,4 +27,4 @@
 - Greater variety of sounds, explosions, shots missed, etc
 - Improved system for placing ships
 - Exit button
-- Optimised animations
+- More animations
