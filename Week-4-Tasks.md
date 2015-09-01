@@ -15,3 +15,16 @@
 	- Resources folder
 		○ Contains all animations, fonts, images, panels, sounds a .txt to save high scores to. 
 		○ These are all required to make allow Battleship game function correctly.  
+
+
+##List of extensions, new ideas and features to be added in the future
+
+- Resizable window
+- Colour-blind mode
+- Coop/online
+- User friendly options/menu
+- Bigger font
+- Greater variety of sounds, explosions, shots missed, etc
+- Improved system for placing ships
+- Exit button
+- Optimised animations
