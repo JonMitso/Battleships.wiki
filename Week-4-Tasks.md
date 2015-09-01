@@ -28,3 +28,10 @@
 - Improved system for placing ships
 - Exit button
 - More animations
+
+## Functional Issues
+-	There are no instruction as to how to play the game
+-	The GUI once the game has started has no labels for any buttons 
+-	When clicking to place a ship on the board, the position of the click does not match where the ship will    actually be placed. Instead it is placed at a random spot on the grid. 
+-	The comment telling the player of a ship exiting in a particular position on the board output incorrectly 
+-	No quit button on game GUI
