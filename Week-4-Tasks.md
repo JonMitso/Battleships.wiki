@@ -51,12 +51,11 @@ These are all required to make allow Battleship game function correctly.
 
 - Resizable window
 - Colour-blind mode
-- Coop/online
-- User friendly options/menu
+- Co-op
 - Bigger font
-- Greater variety of sounds, explosions, shots missed, etc
-- Improved system for placing ships
-- Exit button
+- Greater variety of sounds, explosions, shots missed, 
+- Improved UI for placing ships
+- Exit button displayed on play screen
 - More animations
 
 ## Functional Issues
@@ -69,6 +68,7 @@ These are all required to make allow Battleship game function correctly.
 -       Ships will disappear off the screen when attempting to move it to an illegal position (such as on top of another ship/not enough room)
 -      Cannot rotate ships after they're placed
 -      Randomly generating ships creates incorrect error messages of ship placement
+-      No coordinate system to help the user
 
 ## List of redundant files
 -	deploy_button_hl
