@@ -65,6 +65,11 @@ These are all required to make allow Battleship game function correctly.
 -	When clicking to place a ship on the board, the position of the click does not match where the ship will    actually be placed. Instead it is placed at a random spot on the grid. 
 -	The comment telling the player of a ship exiting in a particular position on the board output incorrectly 
 -	No quit button on game GUI
+-       Clicking the left and right buttons on the ship placement screen doesn't correctly move the ship left or right.
+-       Ships will disappear off the screen when attempting to move it to an illegal position (such as on top of another ship/not enough room)
+-      Cannot rotate ships after they are placed.
+-      Incorrect error messages when refreshing/randomly generating ship placement
+-      Randomly generating ships
 
 ## List of redundant files
 -	deploy_button_hl
