@@ -69,6 +69,7 @@ These are all required to make allow Battleship game function correctly.
 -      Cannot rotate ships after they're placed
 -      Randomly generating ships creates incorrect error messages of ship placement
 -      No coordinate system to help the user
+-      Highscores don't save to the leaderboard
 
 ## List of redundant files
 -	deploy_button_hl
